@@ -7,3 +7,7 @@
 - <https://faultlore.com/blah/text-hates-you/> | [[archived]](https://web.archive.org/web/20230314223502/https://faultlore.com/blah/text-hates-you/)
 - https://github.com/servo/font-kit/wiki/FAQ | [[archived]](https://web.archive.org/web/20230314223536/https://github.com/servo/font-kit/wiki/FAQ)
 
+## Curves
+
+- https://blend2d.com/research/precise_offset_curves.pdf
+- https://blend2d.com/research/simplify_and_offset_bezier_curves.pdf
